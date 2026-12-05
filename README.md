@@ -1,4 +1,4 @@
-# Πρακτικά 3ου Συνεδρίου Σεβασμίων Διδασκάλων — ΕΜΣτΕ
+ # Πρακτικά 3ου Συνεδρίου Σεβασμίων Διδασκάλων — ΕΜΣτΕ
 # Minutes of the 3rd Conference of Worshipful Masters — NGLG
 
 ## 🌐 Ζωντανή σελίδα / Live page
