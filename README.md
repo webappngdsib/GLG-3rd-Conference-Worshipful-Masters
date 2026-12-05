@@ -2,7 +2,7 @@
 # Minutes of the 3rd Conference of Worshipful Masters — NGLG
 
 ## 🌐 Ζωντανή σελίδα / Live page
-
+ 
 **👉 https://webappngdsib.github.io/GLG-3rd-Conference-Worshipful-Masters/**
 
 | | Ελληνικά | English |
