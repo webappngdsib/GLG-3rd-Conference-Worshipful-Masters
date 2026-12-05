@@ -37,7 +37,7 @@ h1,h2,h3{font-family:var(--f-d);font-weight:400;line-height:1.08;text-wrap:balan
 <body>
 
 <style>
-.lang{position:fixed;top:14px;right:14px;z-index:30;font:500 13px/1 var(--f-m);color:#fff;background:rgba(20,20,22,.82);border:1px solid rgba(255,255,255,.35);padding:12px 15px;border-radius:22px;text-decoration:none}.lang:focus-visible{outline:2px solid #fff}@media print{.lang{display:none}}
+.lang{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:16px;box-shadow:0 6px 18px rgba(0,0,0,.5);z-index:30;font:500 13px/1 var(--f-m);color:#fff;background:rgba(20,20,22,.82);border:1px solid rgba(255,255,255,.35);padding:12px 15px;border-radius:22px;text-decoration:none}.lang:focus-visible{outline:2px solid #fff}.lang2{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:11px 18px;border-radius:24px;border:1.5px solid #f2d796;color:#f2d796;font:500 14px/1 var(--f-m);text-decoration:none;background:rgba(0,0,0,.25)}.lang2:hover{background:#f2d796;color:#1b1d21}.lang2:focus-visible{outline:2px solid #fff}@media print{.lang2{display:none}}@media print{.lang{display:none}}
 /* ---------- material rail ---------- */
 .rail{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:6px}
 .rail a{display:grid;grid-template-columns:34px auto;align-items:center;gap:10px;text-decoration:none;color:#a9a59c;font:12px/1.2 var(--f-m);padding:4px 8px 4px 4px;border-radius:6px;transition:color .3s,background .3s}
@@ -137,6 +137,7 @@ figure{margin:0}figcaption{font:12.5px/1.45 var(--f-m);opacity:.8;margin-top:8px
    <div class="dock mono"><span>RECORD OF PROCEEDINGS · FILE 03/2026</span><span>Material I — Iron</span><span>Lodge of Installed Masters No. 18</span></div>
    <div class="cover">
     <div>
+     <a class="lang2" href="index.html" hreflang="el" lang="el">ΕΛ · Ανάγνωση στα Ελληνικά →</a>
      <h1>Minutes</h1>
      <p class="sub">3rd Conference of Worshipful Masters<br>of the National Grand Lodge of Greece</p>
      <dl class="docket">
